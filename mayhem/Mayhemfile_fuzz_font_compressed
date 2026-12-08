@@ -1,0 +1,10 @@
+project: savantenvs/Nuklear
+target: fuzz_font_compressed
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_font_compressed/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_font_compressed
+    libfuzzer: true
+    timeout: 10
